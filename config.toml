@@ -158,6 +158,7 @@ S-tab = "move_parent_node_start"
 # "." = "file_picker_in_current_buffer_directory"
 
 [keys.insert]
+"C-[" = "normal_mode"
 C-s = ["normal_mode", ":write", "insert_mode"]
 A-s = "commit_undo_checkpoint"
 # Duplicate lines up/down
